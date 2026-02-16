@@ -1,0 +1,24 @@
+# Ignore uploaded images
+uploads/*
+!uploads/.htaccess
+
+# Keep uploads directory structure
+/uploads/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cache files
+.cache/
+*.log
+
+# Session files
+session/
